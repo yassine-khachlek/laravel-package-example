@@ -1,3 +1,5 @@
+
+
 # Laravel Package Example
 
 And example of a Laravel package.
@@ -14,7 +16,7 @@ And example of a Laravel package.
 
 ### Installation
 
-Install wia composer:
+Install via composer:
 
 ```
 composer require yassine-khachlek/laravel-package-example
